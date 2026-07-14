@@ -2,7 +2,7 @@
 
 A deployed web app that discovers and classifies text topics using NMF (Non-negative Matrix Factorization) and TF-IDF. Paste in any sentence or short passage and get back a confidence score for each of 5 discovered topics — not just a single predicted label.
 
-**Live app:** [nmf-topic-classifier.streamlit.app]([https://nmf-topic-classifier-xxxxx.streamlit.app](https://nmf-topic-classifier-pmdavborlyfx9j2wfnuszt.streamlit.app/)) 
+**Live app:** [nmf-topic-classifier-pmdavborlyfx9j2wfnuszt.streamlit.app](https://nmf-topic-classifier-pmdavborlyfx9j2wfnuszt.streamlit.app/)
 
 ## Overview
 
